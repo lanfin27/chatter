@@ -1,0 +1,230 @@
+{
+  "ko": {
+    "language_name": "Korean",
+    "flag": "KR",
+    "voices": [
+      {
+        "id": "ko_male_1",
+        "name": "민수 (남성)",
+        "gender": "male",
+        "description": "차분하고 신뢰감 있는 남성 목소리",
+        "file": "ko/male_1.wav",
+        "tags": ["narration", "business", "calm"],
+        "default_exaggeration": 0.3
+      },
+      {
+        "id": "ko_male_2",
+        "name": "준혁 (남성)",
+        "gender": "male",
+        "description": "밝고 활기찬 남성 목소리",
+        "file": "ko/male_2.wav",
+        "tags": ["energetic", "youtube", "bright"],
+        "default_exaggeration": 0.6
+      },
+      {
+        "id": "ko_female_1",
+        "name": "수진 (여성)",
+        "gender": "female",
+        "description": "부드럽고 친근한 여성 목소리",
+        "file": "ko/female_1.wav",
+        "tags": ["friendly", "customer_service", "warm"],
+        "default_exaggeration": 0.4
+      },
+      {
+        "id": "ko_female_2",
+        "name": "하나 (여성)",
+        "gender": "female",
+        "description": "밝고 경쾌한 여성 목소리",
+        "file": "ko/female_2.wav",
+        "tags": ["bright", "advertisement", "cheerful"],
+        "default_exaggeration": 0.7
+      },
+      {
+        "id": "ko_narrator",
+        "name": "내레이터 (중성)",
+        "gender": "neutral",
+        "description": "전문 내레이션 목소리",
+        "file": "ko/narrator.wav",
+        "tags": ["narration", "documentary", "professional"],
+        "default_exaggeration": 0.3
+      }
+    ]
+  },
+  "en": {
+    "language_name": "English",
+    "flag": "US",
+    "voices": [
+      {
+        "id": "en_male_1",
+        "name": "John (Male)",
+        "gender": "male",
+        "description": "Professional American male voice",
+        "file": "en/male_1.wav",
+        "tags": ["professional", "narration", "clear"],
+        "default_exaggeration": 0.4
+      },
+      {
+        "id": "en_female_1",
+        "name": "Sarah (Female)",
+        "gender": "female",
+        "description": "Warm and friendly female voice",
+        "file": "en/female_1.wav",
+        "tags": ["friendly", "podcast", "warm"],
+        "default_exaggeration": 0.5
+      },
+      {
+        "id": "en_narrator",
+        "name": "Narrator (Neutral)",
+        "gender": "neutral",
+        "description": "Professional narrator voice",
+        "file": "en/narrator.wav",
+        "tags": ["narration", "documentary"],
+        "default_exaggeration": 0.3
+      }
+    ]
+  },
+  "ja": {
+    "language_name": "Japanese",
+    "flag": "JP",
+    "voices": [
+      {
+        "id": "ja_male_1",
+        "name": "健太 (男性)",
+        "gender": "male",
+        "description": "落ち着いた男性の声",
+        "file": "ja/male_1.wav",
+        "tags": ["calm", "professional"],
+        "default_exaggeration": 0.4
+      },
+      {
+        "id": "ja_female_1",
+        "name": "さくら (女性)",
+        "gender": "female",
+        "description": "明るく親しみやすい女性の声",
+        "file": "ja/female_1.wav",
+        "tags": ["bright", "friendly"],
+        "default_exaggeration": 0.5
+      }
+    ]
+  },
+  "zh": {
+    "language_name": "Chinese",
+    "flag": "CN",
+    "voices": [
+      {
+        "id": "zh_male_1",
+        "name": "明明 (男)",
+        "gender": "male",
+        "description": "专业稳重的男性声音",
+        "file": "zh/male_1.wav",
+        "tags": ["professional", "calm"],
+        "default_exaggeration": 0.4
+      },
+      {
+        "id": "zh_female_1",
+        "name": "小红 (女)",
+        "gender": "female",
+        "description": "温柔亲切的女性声音",
+        "file": "zh/female_1.wav",
+        "tags": ["warm", "friendly"],
+        "default_exaggeration": 0.5
+      }
+    ]
+  },
+  "es": {
+    "language_name": "Spanish",
+    "flag": "ES",
+    "voices": [
+      {
+        "id": "es_male_1",
+        "name": "Carlos (Masculino)",
+        "gender": "male",
+        "description": "Voz masculina profesional",
+        "file": "es/male_1.wav",
+        "tags": ["professional"],
+        "default_exaggeration": 0.5
+      },
+      {
+        "id": "es_female_1",
+        "name": "Maria (Femenino)",
+        "gender": "female",
+        "description": "Voz femenina amigable",
+        "file": "es/female_1.wav",
+        "tags": ["friendly"],
+        "default_exaggeration": 0.5
+      }
+    ]
+  },
+  "fr": {
+    "language_name": "French",
+    "flag": "FR",
+    "voices": [
+      {
+        "id": "fr_male_1",
+        "name": "Pierre (Masculin)",
+        "gender": "male",
+        "description": "Voix masculine professionnelle",
+        "file": "fr/male_1.wav",
+        "tags": ["professional"],
+        "default_exaggeration": 0.5
+      },
+      {
+        "id": "fr_female_1",
+        "name": "Sophie (Feminin)",
+        "gender": "female",
+        "description": "Voix feminine chaleureuse",
+        "file": "fr/female_1.wav",
+        "tags": ["warm"],
+        "default_exaggeration": 0.5
+      }
+    ]
+  },
+  "de": {
+    "language_name": "German",
+    "flag": "DE",
+    "voices": [
+      {
+        "id": "de_male_1",
+        "name": "Hans (Mannlich)",
+        "gender": "male",
+        "description": "Professionelle mannliche Stimme",
+        "file": "de/male_1.wav",
+        "tags": ["professional"],
+        "default_exaggeration": 0.4
+      },
+      {
+        "id": "de_female_1",
+        "name": "Anna (Weiblich)",
+        "gender": "female",
+        "description": "Freundliche weibliche Stimme",
+        "file": "de/female_1.wav",
+        "tags": ["friendly"],
+        "default_exaggeration": 0.5
+      }
+    ]
+  },
+  "pt": {
+    "language_name": "Portuguese",
+    "flag": "BR",
+    "voices": [
+      {
+        "id": "pt_male_1",
+        "name": "Pedro (Masculino)",
+        "gender": "male",
+        "description": "Voz masculina profissional",
+        "file": "pt/male_1.wav",
+        "tags": ["professional"],
+        "default_exaggeration": 0.5
+      },
+      {
+        "id": "pt_female_1",
+        "name": "Ana (Feminino)",
+        "gender": "female",
+        "description": "Voz feminina amigavel",
+        "file": "pt/female_1.wav",
+        "tags": ["friendly"],
+        "default_exaggeration": 0.5
+      }
+    ]
+  }
+}
